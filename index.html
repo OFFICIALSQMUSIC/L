@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>LUMEN — Swarm</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="app">
+    <canvas id="game"></canvas>
+
+    <div id="hud" class="hidden">
+      <div id="top-bar">
+        <div class="stat">
+          <span class="label">LVL</span>
+          <span id="lvl">1</span>
+        </div>
+        <div id="xp-bar-wrap"><div id="xp-bar"></div></div>
+        <div class="stat">
+          <span class="label">TIME</span>
+          <span id="time">0:00</span>
+        </div>
+      </div>
+      <div id="sub-bar">
+        <div id="kill-count">Kills: <span id="kills">0</span></div>
+        <div id="combo-display" class="hidden">COMBO x<span id="combo">1</span></div>
+      </div>
+      <div id="hp-bar-wrap">
+        <div id="hp-bar"></div>
+        <span id="hp-text">100/100</span>
+      </div>
+      <div id="boss-bar-wrap" class="hidden">
+        <div id="boss-name">ELITE THREAT</div>
+        <div id="boss-bar-bg"><div id="boss-bar"></div></div>
+      </div>
+    </div>
+
+    <div id="menu" class="screen">
+      <div class="logo">
+        <h1>LUMEN</h1>
+        <h2>SWARM</h2>
+      </div>
+      <p class="tagline">Survive the endless neon swarm</p>
+      <button id="btn-start" class="btn main">START</button>
+      <div class="best">Best time: <span id="best-time">0:00</span> · Best kills: <span id="best-kills">0</span></div>
+      <div class="hint">Move with mouse / touch • Weapons auto-fire<br>Collect XP · Level up · Choose upgrades · Survive</div>
+    </div>
+
+    <div id="levelup" class="screen hidden">
+      <h2>LEVEL UP</h2>
+      <p class="sub">Choose an upgrade</p>
+      <div id="upgrade-choices"></div>
+    </div>
+
+    <div id="gameover" class="screen hidden">
+      <h2>OVERWHELMED</h2>
+      <div class="go-stats">
+        <div>Survived <span id="go-time">0:00</span></div>
+        <div>Kills <span id="go-kills">0</span></div>
+        <div>Level <span id="go-lvl">1</span></div>
+        <div>Max Combo <span id="go-combo">x1</span></div>
+      </div>
+      <button id="btn-again" class="btn main">AGAIN</button>
+      <button id="btn-menu" class="btn">MENU</button>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
